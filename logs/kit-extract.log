@@ -1,0 +1,4 @@
+extract_exit=0
+{'bundle_sha256': '85e80c8865ab9e8a729949df99997378c19c654e522259eba0e0d95f1c504abf'}
+keys: ['bundle_sha256', 'competition', 'dataset_sha256', 'files', 'format', 'harness_version', 'phase', 'pricing_rev', 'protocol', 'scorer_version']
+0.1.0 (kit level 94, build 322a753475b7)

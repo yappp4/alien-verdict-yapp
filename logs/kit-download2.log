@@ -1,0 +1,8 @@
+attempt 0 done, size= 12090670 total= 17210568
+attempt 1 done, size= 11896581 total= 17210568
+attempt 2 done, size= 13665025 total= 17210568
+attempt 3 done, size= 11855073 total= 17210568
+attempt 4 done, size= 13352231 total= 17210568
+FAILED after retries
+exit=1
+-rw-rw---- 1 root nogroup 13352231 Dec  3 01:58 kit.tar.gz
