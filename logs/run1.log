@@ -1,6 +1,0 @@
-review is 273 chars, gate needs 1-250
-exit=1
-Traceback (most recent call last):
-  File "<string>", line 2, in <module>
-FileNotFoundError: [Errno 2] No such file or directory: '/tmp/alien-out/entry.txt'
-ls: cannot access '/tmp/alien-out/entry.txt': No such file or directory
